@@ -1,0 +1,201 @@
+technique_id,family_ar,family_en,technique_ar,technique_en,difficulty,platform,linked_skill_id,status
+CTR-001,انتقالات سلسة,Seamless transitions,انتقالات سلسة — دائري / مستمر,Seamless transitions — circular / continuous,intermediate,platform-independent,,catalogued
+CTR-002,انتقالات سلسة,Seamless transitions,انتقالات سلسة — دائري / نبضي,Seamless transitions — circular / pulsed,advanced,platform-independent,,catalogued
+CTR-003,انتقالات سلسة,Seamless transitions,انتقالات سلسة — دائري / متسارع,Seamless transitions — circular / accelerating,foundation,platform-independent,,catalogued
+CTR-004,انتقالات سلسة,Seamless transitions,انتقالات سلسة — دائري / متناقص,Seamless transitions — circular / decelerating,intermediate,platform-independent,,catalogued
+CTR-005,انتقالات سلسة,Seamless transitions,انتقالات سلسة — أفقي / مستمر,Seamless transitions — horizontal / continuous,advanced,platform-independent,,catalogued
+CTR-006,انتقالات سلسة,Seamless transitions,انتقالات سلسة — أفقي / نبضي,Seamless transitions — horizontal / pulsed,foundation,platform-independent,,catalogued
+CTR-007,انتقالات سلسة,Seamless transitions,انتقالات سلسة — أفقي / متسارع,Seamless transitions — horizontal / accelerating,intermediate,platform-independent,,catalogued
+CTR-008,انتقالات سلسة,Seamless transitions,انتقالات سلسة — أفقي / متناقص,Seamless transitions — horizontal / decelerating,advanced,platform-independent,,catalogued
+CTR-009,انتقالات سلسة,Seamless transitions,انتقالات سلسة — عمودي / مستمر,Seamless transitions — vertical / continuous,foundation,platform-independent,,catalogued
+CTR-010,انتقالات سلسة,Seamless transitions,انتقالات سلسة — عمودي / نبضي,Seamless transitions — vertical / pulsed,intermediate,platform-independent,,catalogued
+CTR-011,انتقالات سلسة,Seamless transitions,انتقالات سلسة — عمودي / متسارع,Seamless transitions — vertical / accelerating,advanced,platform-independent,,catalogued
+CTR-012,انتقالات سلسة,Seamless transitions,انتقالات سلسة — عمودي / متناقص,Seamless transitions — vertical / decelerating,foundation,platform-independent,,catalogued
+CTR-013,انتقالات سلسة,Seamless transitions,انتقالات سلسة — قطري / مستمر,Seamless transitions — diagonal / continuous,intermediate,platform-independent,,catalogued
+CTR-014,انتقالات سلسة,Seamless transitions,انتقالات سلسة — قطري / نبضي,Seamless transitions — diagonal / pulsed,advanced,platform-independent,,catalogued
+CTR-015,انتقالات سلسة,Seamless transitions,انتقالات سلسة — قطري / متسارع,Seamless transitions — diagonal / accelerating,foundation,platform-independent,,catalogued
+CTR-016,انتقالات سلسة,Seamless transitions,انتقالات سلسة — قطري / متناقص,Seamless transitions — diagonal / decelerating,intermediate,platform-independent,,catalogued
+CTR-017,انتقالات سلسة,Seamless transitions,انتقالات سلسة — داخلي نحو المركز / مستمر,Seamless transitions — inward to center / continuous,advanced,platform-independent,,catalogued
+CTR-018,انتقالات سلسة,Seamless transitions,انتقالات سلسة — داخلي نحو المركز / نبضي,Seamless transitions — inward to center / pulsed,foundation,platform-independent,,catalogued
+CTR-019,انتقالات سلسة,Seamless transitions,انتقالات سلسة — داخلي نحو المركز / متسارع,Seamless transitions — inward to center / accelerating,intermediate,platform-independent,,catalogued
+CTR-020,انتقالات سلسة,Seamless transitions,انتقالات سلسة — داخلي نحو المركز / متناقص,Seamless transitions — inward to center / decelerating,advanced,platform-independent,,catalogued
+CTR-021,ماتش كت,Match cuts,ماتش كت — موضع / إلى الأمام,Match cuts — position / forward,foundation,platform-independent,MG-TRN-001,pilot-documented
+CTR-022,ماتش كت,Match cuts,ماتش كت — موضع / إلى الخلف,Match cuts — position / backward,intermediate,platform-independent,,catalogued
+CTR-023,ماتش كت,Match cuts,ماتش كت — موضع / دوران,Match cuts — position / rotation,advanced,platform-independent,,catalogued
+CTR-024,ماتش كت,Match cuts,ماتش كت — موضع / سقوط/هبوط,Match cuts — position / falling,foundation,platform-independent,,catalogued
+CTR-025,ماتش كت,Match cuts,ماتش كت — شكل / إلى الأمام,Match cuts — shape / forward,intermediate,platform-independent,,catalogued
+CTR-026,ماتش كت,Match cuts,ماتش كت — شكل / إلى الخلف,Match cuts — shape / backward,advanced,platform-independent,,catalogued
+CTR-027,ماتش كت,Match cuts,ماتش كت — شكل / دوران,Match cuts — shape / rotation,foundation,platform-independent,,catalogued
+CTR-028,ماتش كت,Match cuts,ماتش كت — شكل / سقوط/هبوط,Match cuts — shape / falling,intermediate,platform-independent,,catalogued
+CTR-029,ماتش كت,Match cuts,ماتش كت — اتجاه حركة / إلى الأمام,Match cuts — motion direction / forward,advanced,platform-independent,,catalogued
+CTR-030,ماتش كت,Match cuts,ماتش كت — اتجاه حركة / إلى الخلف,Match cuts — motion direction / backward,foundation,platform-independent,,catalogued
+CTR-031,ماتش كت,Match cuts,ماتش كت — اتجاه حركة / دوران,Match cuts — motion direction / rotation,intermediate,platform-independent,,catalogued
+CTR-032,ماتش كت,Match cuts,ماتش كت — اتجاه حركة / سقوط/هبوط,Match cuts — motion direction / falling,advanced,platform-independent,,catalogued
+CTR-033,ماتش كت,Match cuts,ماتش كت — صوت / إلى الأمام,Match cuts — sound / forward,foundation,platform-independent,,catalogued
+CTR-034,ماتش كت,Match cuts,ماتش كت — صوت / إلى الخلف,Match cuts — sound / backward,intermediate,platform-independent,,catalogued
+CTR-035,ماتش كت,Match cuts,ماتش كت — صوت / دوران,Match cuts — sound / rotation,advanced,platform-independent,,catalogued
+CTR-036,ماتش كت,Match cuts,ماتش كت — صوت / سقوط/هبوط,Match cuts — sound / falling,foundation,platform-independent,,catalogued
+CTR-037,ماتش كت,Match cuts,ماتش كت — لون / إلى الأمام,Match cuts — colour / forward,intermediate,platform-independent,,catalogued
+CTR-038,ماتش كت,Match cuts,ماتش كت — لون / إلى الخلف,Match cuts — colour / backward,advanced,platform-independent,,catalogued
+CTR-039,ماتش كت,Match cuts,ماتش كت — لون / دوران,Match cuts — colour / rotation,foundation,platform-independent,,catalogued
+CTR-040,ماتش كت,Match cuts,ماتش كت — لون / سقوط/هبوط,Match cuts — colour / falling,intermediate,platform-independent,,catalogued
+CTR-041,انتقالات ويب,Whip transitions,انتقالات ويب — يميناً / فائقة,Whip transitions — rightward / very fast,advanced,android,MG-TRN-002,pilot-documented
+CTR-042,انتقالات ويب,Whip transitions,انتقالات ويب — يميناً / متوسطة,Whip transitions — rightward / medium,foundation,android,,catalogued
+CTR-043,انتقالات ويب,Whip transitions,انتقالات ويب — يميناً / مع سحب وتباطؤ,Whip transitions — rightward / with drag/settle,intermediate,android,,catalogued
+CTR-044,انتقالات ويب,Whip transitions,انتقالات ويب — يساراً / فائقة,Whip transitions — leftward / very fast,advanced,android,,catalogued
+CTR-045,انتقالات ويب,Whip transitions,انتقالات ويب — يساراً / متوسطة,Whip transitions — leftward / medium,foundation,android,,catalogued
+CTR-046,انتقالات ويب,Whip transitions,انتقالات ويب — يساراً / مع سحب وتباطؤ,Whip transitions — leftward / with drag/settle,intermediate,android,,catalogued
+CTR-047,انتقالات ويب,Whip transitions,انتقالات ويب — أعلى / فائقة,Whip transitions — upward / very fast,advanced,android,,catalogued
+CTR-048,انتقالات ويب,Whip transitions,انتقالات ويب — أعلى / متوسطة,Whip transitions — upward / medium,foundation,android,,catalogued
+CTR-049,انتقالات ويب,Whip transitions,انتقالات ويب — أعلى / مع سحب وتباطؤ,Whip transitions — upward / with drag/settle,intermediate,android,,catalogued
+CTR-050,انتقالات ويب,Whip transitions,انتقالات ويب — أسفل / فائقة,Whip transitions — downward / very fast,advanced,android,,catalogued
+CTR-051,انتقالات ويب,Whip transitions,انتقالات ويب — أسفل / متوسطة,Whip transitions — downward / medium,foundation,android,,catalogued
+CTR-052,انتقالات ويب,Whip transitions,انتقالات ويب — أسفل / مع سحب وتباطؤ,Whip transitions — downward / with drag/settle,intermediate,android,,catalogued
+CTR-053,انتقالات ويب,Whip transitions,انتقالات ويب — قطري صاعد / فائقة,Whip transitions — diagonal up / very fast,advanced,android,,catalogued
+CTR-054,انتقالات ويب,Whip transitions,انتقالات ويب — قطري صاعد / متوسطة,Whip transitions — diagonal up / medium,foundation,android,,catalogued
+CTR-055,انتقالات ويب,Whip transitions,انتقالات ويب — قطري صاعد / مع سحب وتباطؤ,Whip transitions — diagonal up / with drag/settle,intermediate,android,,catalogued
+CTR-056,انتقالات ويب,Whip transitions,انتقالات ويب — قطري هابط / فائقة,Whip transitions — diagonal down / very fast,advanced,android,,catalogued
+CTR-057,انتقالات ويب,Whip transitions,انتقالات ويب — قطري هابط / متوسطة,Whip transitions — diagonal down / medium,foundation,android,,catalogued
+CTR-058,انتقالات ويب,Whip transitions,انتقالات ويب — قطري هابط / مع سحب وتباطؤ,Whip transitions — diagonal down / with drag/settle,intermediate,android,,catalogued
+CTR-059,انتقالات ماسك,Mask transitions,انتقالات ماسك — دائرة / من اليمين,Mask transitions — circle / from right,advanced,android,MG-TRN-003,pilot-documented
+CTR-060,انتقالات ماسك,Mask transitions,انتقالات ماسك — دائرة / من اليسار,Mask transitions — circle / from left,foundation,android,,catalogued
+CTR-061,انتقالات ماسك,Mask transitions,انتقالات ماسك — دائرة / من الأسفل,Mask transitions — circle / from below,intermediate,android,,catalogued
+CTR-062,انتقالات ماسك,Mask transitions,انتقالات ماسك — دائرة / من المركز للخارج,Mask transitions — circle / center outward,advanced,android,,catalogued
+CTR-063,انتقالات ماسك,Mask transitions,انتقالات ماسك — مستطيل / من اليمين,Mask transitions — rectangle / from right,foundation,android,,catalogued
+CTR-064,انتقالات ماسك,Mask transitions,انتقالات ماسك — مستطيل / من اليسار,Mask transitions — rectangle / from left,intermediate,android,,catalogued
+CTR-065,انتقالات ماسك,Mask transitions,انتقالات ماسك — مستطيل / من الأسفل,Mask transitions — rectangle / from below,advanced,android,,catalogued
+CTR-066,انتقالات ماسك,Mask transitions,انتقالات ماسك — مستطيل / من المركز للخارج,Mask transitions — rectangle / center outward,foundation,android,,catalogued
+CTR-067,انتقالات ماسك,Mask transitions,انتقالات ماسك — شكل الهدف / من اليمين,Mask transitions — subject shape / from right,intermediate,android,,catalogued
+CTR-068,انتقالات ماسك,Mask transitions,انتقالات ماسك — شكل الهدف / من اليسار,Mask transitions — subject shape / from left,advanced,android,,catalogued
+CTR-069,انتقالات ماسك,Mask transitions,انتقالات ماسك — شكل الهدف / من الأسفل,Mask transitions — subject shape / from below,foundation,android,,catalogued
+CTR-070,انتقالات ماسك,Mask transitions,انتقالات ماسك — شكل الهدف / من المركز للخارج,Mask transitions — subject shape / center outward,intermediate,android,,catalogued
+CTR-071,انتقالات ماسك,Mask transitions,انتقالات ماسك — حرف/رمز / من اليمين,Mask transitions — letter/symbol / from right,advanced,android,,catalogued
+CTR-072,انتقالات ماسك,Mask transitions,انتقالات ماسك — حرف/رمز / من اليسار,Mask transitions — letter/symbol / from left,foundation,android,,catalogued
+CTR-073,انتقالات ماسك,Mask transitions,انتقالات ماسك — حرف/رمز / من الأسفل,Mask transitions — letter/symbol / from below,intermediate,android,,catalogued
+CTR-074,انتقالات ماسك,Mask transitions,انتقالات ماسك — حرف/رمز / من المركز للخارج,Mask transitions — letter/symbol / center outward,advanced,android,,catalogued
+CTR-075,انتقالات ماسك,Mask transitions,انتقالات ماسك — خط مائل / من اليمين,Mask transitions — diagonal bar / from right,foundation,android,,catalogued
+CTR-076,انتقالات ماسك,Mask transitions,انتقالات ماسك — خط مائل / من اليسار,Mask transitions — diagonal bar / from left,intermediate,android,,catalogued
+CTR-077,انتقالات ماسك,Mask transitions,انتقالات ماسك — خط مائل / من الأسفل,Mask transitions — diagonal bar / from below,advanced,android,,catalogued
+CTR-078,انتقالات ماسك,Mask transitions,انتقالات ماسك — خط مائل / من المركز للخارج,Mask transitions — diagonal bar / center outward,foundation,android,,catalogued
+CTR-079,انتقالات ماسك,Mask transitions,انتقالات ماسك — تموج حر / من اليمين,Mask transitions — free-form wave / from right,intermediate,android,,catalogued
+CTR-080,انتقالات ماسك,Mask transitions,انتقالات ماسك — تموج حر / من اليسار,Mask transitions — free-form wave / from left,advanced,android,,catalogued
+CTR-081,انتقالات ماسك,Mask transitions,انتقالات ماسك — تموج حر / من الأسفل,Mask transitions — free-form wave / from below,foundation,android,,catalogued
+CTR-082,انتقالات ماسك,Mask transitions,انتقالات ماسك — تموج حر / من المركز للخارج,Mask transitions — free-form wave / center outward,intermediate,android,,catalogued
+CTR-083,تسربات ضوء,Light leaks,تسربات ضوء — أفقي / حاد قصير,Light leaks — horizontal streak / short sharp,advanced,platform-independent,,catalogued
+CTR-084,تسربات ضوء,Light leaks,تسربات ضوء — أفقي / ناعم طويل,Light leaks — horizontal streak / long soft,foundation,platform-independent,,catalogued
+CTR-085,تسربات ضوء,Light leaks,تسربات ضوء — أفقي / نبضي مزدوج,Light leaks — horizontal streak / double pulse,intermediate,platform-independent,,catalogued
+CTR-086,تسربات ضوء,Light leaks,تسربات ضوء — أفقي / متدرج متصاعد,Light leaks — horizontal streak / rising ramp,advanced,platform-independent,,catalogued
+CTR-087,تسربات ضوء,Light leaks,تسربات ضوء — دائري منتشر / حاد قصير,Light leaks — round bloom / short sharp,foundation,platform-independent,,catalogued
+CTR-088,تسربات ضوء,Light leaks,تسربات ضوء — دائري منتشر / ناعم طويل,Light leaks — round bloom / long soft,intermediate,platform-independent,,catalogued
+CTR-089,تسربات ضوء,Light leaks,تسربات ضوء — دائري منتشر / نبضي مزدوج,Light leaks — round bloom / double pulse,advanced,platform-independent,,catalogued
+CTR-090,تسربات ضوء,Light leaks,تسربات ضوء — دائري منتشر / متدرج متصاعد,Light leaks — round bloom / rising ramp,foundation,platform-independent,,catalogued
+CTR-091,تسربات ضوء,Light leaks,تسربات ضوء — وهج زاوية / حاد قصير,Light leaks — corner flare / short sharp,intermediate,platform-independent,,catalogued
+CTR-092,تسربات ضوء,Light leaks,تسربات ضوء — وهج زاوية / ناعم طويل,Light leaks — corner flare / long soft,advanced,platform-independent,,catalogued
+CTR-093,تسربات ضوء,Light leaks,تسربات ضوء — وهج زاوية / نبضي مزدوج,Light leaks — corner flare / double pulse,foundation,platform-independent,,catalogued
+CTR-094,تسربات ضوء,Light leaks,تسربات ضوء — وهج زاوية / متدرج متصاعد,Light leaks — corner flare / rising ramp,intermediate,platform-independent,,catalogued
+CTR-095,تسربات ضوء,Light leaks,تسربات ضوء — وميض كامل / حاد قصير,Light leaks — full-frame flash / short sharp,advanced,platform-independent,,catalogued
+CTR-096,تسربات ضوء,Light leaks,تسربات ضوء — وميض كامل / ناعم طويل,Light leaks — full-frame flash / long soft,foundation,platform-independent,,catalogued
+CTR-097,تسربات ضوء,Light leaks,تسربات ضوء — وميض كامل / نبضي مزدوج,Light leaks — full-frame flash / double pulse,intermediate,platform-independent,,catalogued
+CTR-098,تسربات ضوء,Light leaks,تسربات ضوء — وميض كامل / متدرج متصاعد,Light leaks — full-frame flash / rising ramp,advanced,platform-independent,,catalogued
+CTR-099,انتقالات زوم,Zoom transitions,انتقالات زوم — داخلاً للأمام / مركز الكادر,Zoom transitions — push through / frame center,foundation,android,MG-TRN-004,pilot-documented
+CTR-100,انتقالات زوم,Zoom transitions,انتقالات زوم — داخلاً للأمام / وجه,Zoom transitions — push through / face,intermediate,android,,catalogued
+CTR-101,انتقالات زوم,Zoom transitions,انتقالات زوم — داخلاً للأمام / منتج,Zoom transitions — push through / product,advanced,android,,catalogued
+CTR-102,انتقالات زوم,Zoom transitions,انتقالات زوم — داخلاً للأمام / نص/شعار,Zoom transitions — push through / text/logo,foundation,android,,catalogued
+CTR-103,انتقالات زوم,Zoom transitions,انتقالات زوم — داخلاً للأمام / عنصر متحرك,Zoom transitions — push through / moving element,intermediate,android,,catalogued
+CTR-104,انتقالات زوم,Zoom transitions,انتقالات زوم — داخلاً للأمام / أفق/خط أفق,Zoom transitions — push through / horizon,advanced,android,,catalogued
+CTR-105,انتقالات زوم,Zoom transitions,انتقالات زوم — خارجاً للوراء / مركز الكادر,Zoom transitions — pull through / frame center,foundation,android,,catalogued
+CTR-106,انتقالات زوم,Zoom transitions,انتقالات زوم — خارجاً للوراء / وجه,Zoom transitions — pull through / face,intermediate,android,,catalogued
+CTR-107,انتقالات زوم,Zoom transitions,انتقالات زوم — خارجاً للوراء / منتج,Zoom transitions — pull through / product,advanced,android,,catalogued
+CTR-108,انتقالات زوم,Zoom transitions,انتقالات زوم — خارجاً للوراء / نص/شعار,Zoom transitions — pull through / text/logo,foundation,android,,catalogued
+CTR-109,انتقالات زوم,Zoom transitions,انتقالات زوم — خارجاً للوراء / عنصر متحرك,Zoom transitions — pull through / moving element,intermediate,android,,catalogued
+CTR-110,انتقالات زوم,Zoom transitions,انتقالات زوم — خارجاً للوراء / أفق/خط أفق,Zoom transitions — pull through / horizon,advanced,android,,catalogued
+CTR-111,انتقالات زوم,Zoom transitions,انتقالات زوم — دوراني حلزوني / مركز الكادر,Zoom transitions — spiral / frame center,foundation,android,,catalogued
+CTR-112,انتقالات زوم,Zoom transitions,انتقالات زوم — دوراني حلزوني / وجه,Zoom transitions — spiral / face,intermediate,android,,catalogued
+CTR-113,انتقالات زوم,Zoom transitions,انتقالات زوم — دوراني حلزوني / منتج,Zoom transitions — spiral / product,advanced,android,,catalogued
+CTR-114,انتقالات زوم,Zoom transitions,انتقالات زوم — دوراني حلزوني / نص/شعار,Zoom transitions — spiral / text/logo,foundation,android,,catalogued
+CTR-115,انتقالات زوم,Zoom transitions,انتقالات زوم — دوراني حلزوني / عنصر متحرك,Zoom transitions — spiral / moving element,intermediate,android,,catalogued
+CTR-116,انتقالات زوم,Zoom transitions,انتقالات زوم — دوراني حلزوني / أفق/خط أفق,Zoom transitions — spiral / horizon,advanced,android,,catalogued
+CTR-117,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — دفع للأمام / قصير حاد,Camera-movement transitions — push-in / short sharp,foundation,platform-independent,MG-TRN-006,pilot-documented
+CTR-118,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — دفع للأمام / متوسط,Camera-movement transitions — push-in / medium,intermediate,platform-independent,,catalogued
+CTR-119,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — دفع للأمام / مطول متأمل,Camera-movement transitions — push-in / long contemplative,advanced,platform-independent,,catalogued
+CTR-120,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — سحب للخلف / قصير حاد,Camera-movement transitions — pull-back / short sharp,foundation,platform-independent,,catalogued
+CTR-121,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — سحب للخلف / متوسط,Camera-movement transitions — pull-back / medium,intermediate,platform-independent,,catalogued
+CTR-122,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — سحب للخلف / مطول متأمل,Camera-movement transitions — pull-back / long contemplative,advanced,platform-independent,,catalogued
+CTR-123,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — إزاحة يمين / قصير حاد,Camera-movement transitions — pan right / short sharp,foundation,platform-independent,,catalogued
+CTR-124,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — إزاحة يمين / متوسط,Camera-movement transitions — pan right / medium,intermediate,platform-independent,,catalogued
+CTR-125,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — إزاحة يمين / مطول متأمل,Camera-movement transitions — pan right / long contemplative,advanced,platform-independent,,catalogued
+CTR-126,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — إزاحة يسار / قصير حاد,Camera-movement transitions — pan left / short sharp,foundation,platform-independent,,catalogued
+CTR-127,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — إزاحة يسار / متوسط,Camera-movement transitions — pan left / medium,intermediate,platform-independent,,catalogued
+CTR-128,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — إزاحة يسار / مطول متأمل,Camera-movement transitions — pan left / long contemplative,advanced,platform-independent,,catalogued
+CTR-129,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — صعود عمودي / قصير حاد,Camera-movement transitions — crane up / short sharp,foundation,platform-independent,,catalogued
+CTR-130,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — صعود عمودي / متوسط,Camera-movement transitions — crane up / medium,intermediate,platform-independent,,catalogued
+CTR-131,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — صعود عمودي / مطول متأمل,Camera-movement transitions — crane up / long contemplative,advanced,platform-independent,,catalogued
+CTR-132,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — هبوط عمودي / قصير حاد,Camera-movement transitions — crane down / short sharp,foundation,platform-independent,,catalogued
+CTR-133,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — هبوط عمودي / متوسط,Camera-movement transitions — crane down / medium,intermediate,platform-independent,,catalogued
+CTR-134,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — هبوط عمودي / مطول متأمل,Camera-movement transitions — crane down / long contemplative,advanced,platform-independent,,catalogued
+CTR-135,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — بارالاكس طبقي / قصير حاد,Camera-movement transitions — layered parallax / short sharp,foundation,platform-independent,,catalogued
+CTR-136,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — بارالاكس طبقي / متوسط,Camera-movement transitions — layered parallax / medium,intermediate,platform-independent,,catalogued
+CTR-137,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — بارالاكس طبقي / مطول متأمل,Camera-movement transitions — layered parallax / long contemplative,advanced,platform-independent,,catalogued
+CTR-138,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — ثبات ثم قفزة / قصير حاد,Camera-movement transitions — static then jump / short sharp,foundation,platform-independent,,catalogued
+CTR-139,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — ثبات ثم قفزة / متوسط,Camera-movement transitions — static then jump / medium,intermediate,platform-independent,,catalogued
+CTR-140,انتقالات حركة كاميرا,Camera-movement transitions,انتقالات حركة كاميرا — ثبات ثم قفزة / مطول متأمل,Camera-movement transitions — static then jump / long contemplative,advanced,platform-independent,,catalogued
+CTR-141,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — دوران حول هدف / منتج,3D transitions — orbit / product,foundation,desktop-windows-macos-required,,catalogued
+CTR-142,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — دوران حول هدف / شخصية,3D transitions — orbit / character,intermediate,desktop-windows-macos-required,,catalogued
+CTR-143,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — دوران حول هدف / عمارة/مكان,3D transitions — orbit / architecture/place,advanced,desktop-windows-macos-required,,catalogued
+CTR-144,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — دوران حول هدف / نص/عنوان,3D transitions — orbit / text/title,foundation,desktop-windows-macos-required,,catalogued
+CTR-145,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — عبور بين طبقات / منتج,3D transitions — pass between layers / product,intermediate,desktop-windows-macos-required,,catalogued
+CTR-146,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — عبور بين طبقات / شخصية,3D transitions — pass between layers / character,advanced,desktop-windows-macos-required,,catalogued
+CTR-147,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — عبور بين طبقات / عمارة/مكان,3D transitions — pass between layers / architecture/place,foundation,desktop-windows-macos-required,,catalogued
+CTR-148,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — عبور بين طبقات / نص/عنوان,3D transitions — pass between layers / text/title,intermediate,desktop-windows-macos-required,,catalogued
+CTR-149,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — ميلان منظور / منتج,3D transitions — perspective tilt / product,advanced,desktop-windows-macos-required,,catalogued
+CTR-150,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — ميلان منظور / شخصية,3D transitions — perspective tilt / character,foundation,desktop-windows-macos-required,,catalogued
+CTR-151,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — ميلان منظور / عمارة/مكان,3D transitions — perspective tilt / architecture/place,intermediate,desktop-windows-macos-required,,catalogued
+CTR-152,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — ميلان منظور / نص/عنوان,3D transitions — perspective tilt / text/title,advanced,desktop-windows-macos-required,,catalogued
+CTR-153,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — توسع عمقي / منتج,3D transitions — depth expansion / product,foundation,desktop-windows-macos-required,,catalogued
+CTR-154,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — توسع عمقي / شخصية,3D transitions — depth expansion / character,intermediate,desktop-windows-macos-required,,catalogued
+CTR-155,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — توسع عمقي / عمارة/مكان,3D transitions — depth expansion / architecture/place,advanced,desktop-windows-macos-required,,catalogued
+CTR-156,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — توسع عمقي / نص/عنوان,3D transitions — depth expansion / text/title,foundation,desktop-windows-macos-required,,catalogued
+CTR-157,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — طيّ صفحة مسرحي / منتج,3D transitions — page-fold theatrical / product,intermediate,desktop-windows-macos-required,,catalogued
+CTR-158,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — طيّ صفحة مسرحي / شخصية,3D transitions — page-fold theatrical / character,advanced,desktop-windows-macos-required,,catalogued
+CTR-159,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — طيّ صفحة مسرحي / عمارة/مكان,3D transitions — page-fold theatrical / architecture/place,foundation,desktop-windows-macos-required,,catalogued
+CTR-160,انتقالات ثلاثية الأبعاد,3D transitions,انتقالات ثلاثية الأبعاد — طيّ صفحة مسرحي / نص/عنوان,3D transitions — page-fold theatrical / text/title,intermediate,desktop-windows-macos-required,,catalogued
+CTR-161,انتقالات غليتش,Glitch transitions,انتقالات غليتش — إزاحة قنوات لونية / ومضة واحدة,Glitch transitions — RGB split shift / single burst,advanced,platform-independent,MG-VFX-004,pilot-documented
+CTR-162,انتقالات غليتش,Glitch transitions,انتقالات غليتش — إزاحة قنوات لونية / مزدوجة,Glitch transitions — RGB split shift / double burst,foundation,platform-independent,,catalogued
+CTR-163,انتقالات غليتش,Glitch transitions,انتقالات غليتش — إزاحة قنوات لونية / متصاعدة,Glitch transitions — RGB split shift / building,intermediate,platform-independent,,catalogued
+CTR-164,انتقالات غليتش,Glitch transitions,انتقالات غليتش — إزاحة قنوات لونية / متناقصة مختفية,Glitch transitions — RGB split shift / decaying out,advanced,platform-independent,,catalogued
+CTR-165,انتقالات غليتش,Glitch transitions,انتقالات غليتش — شرائح مقطعة / ومضة واحدة,Glitch transitions — sliced bands / single burst,foundation,platform-independent,,catalogued
+CTR-166,انتقالات غليتش,Glitch transitions,انتقالات غليتش — شرائح مقطعة / مزدوجة,Glitch transitions — sliced bands / double burst,intermediate,platform-independent,,catalogued
+CTR-167,انتقالات غليتش,Glitch transitions,انتقالات غليتش — شرائح مقطعة / متصاعدة,Glitch transitions — sliced bands / building,advanced,platform-independent,,catalogued
+CTR-168,انتقالات غليتش,Glitch transitions,انتقالات غليتش — شرائح مقطعة / متناقصة مختفية,Glitch transitions — sliced bands / decaying out,foundation,platform-independent,,catalogued
+CTR-169,انتقالات غليتش,Glitch transitions,انتقالات غليتش — ضجيج رقمي / ومضة واحدة,Glitch transitions — digital noise / single burst,intermediate,platform-independent,,catalogued
+CTR-170,انتقالات غليتش,Glitch transitions,انتقالات غليتش — ضجيج رقمي / مزدوجة,Glitch transitions — digital noise / double burst,advanced,platform-independent,,catalogued
+CTR-171,انتقالات غليتش,Glitch transitions,انتقالات غليتش — ضجيج رقمي / متصاعدة,Glitch transitions — digital noise / building,foundation,platform-independent,,catalogued
+CTR-172,انتقالات غليتش,Glitch transitions,انتقالات غليتش — ضجيج رقمي / متناقصة مختفية,Glitch transitions — digital noise / decaying out,intermediate,platform-independent,,catalogued
+CTR-173,انتقالات غليتش,Glitch transitions,انتقالات غليتش — اهتزاز إشارة / ومضة واحدة,Glitch transitions — signal jitter / single burst,advanced,platform-independent,,catalogued
+CTR-174,انتقالات غليتش,Glitch transitions,انتقالات غليتش — اهتزاز إشارة / مزدوجة,Glitch transitions — signal jitter / double burst,foundation,platform-independent,,catalogued
+CTR-175,انتقالات غليتش,Glitch transitions,انتقالات غليتش — اهتزاز إشارة / متصاعدة,Glitch transitions — signal jitter / building,intermediate,platform-independent,,catalogued
+CTR-176,انتقالات غليتش,Glitch transitions,انتقالات غليتش — اهتزاز إشارة / متناقصة مختفية,Glitch transitions — signal jitter / decaying out,advanced,platform-independent,,catalogued
+CTR-177,انتقالات جسيمات,Particle transitions,انتقالات جسيمات — غبار ضوئي / للداخل مجتمعة,Particle transitions — light dust / inward converging,foundation,platform-independent,MG-VFX-002,pilot-documented
+CTR-178,انتقالات جسيمات,Particle transitions,انتقالات جسيمات — غبار ضوئي / للخارج متناثرة,Particle transitions — light dust / outward dispersing,intermediate,platform-independent,,catalogued
+CTR-179,انتقالات جسيمات,Particle transitions,انتقالات جسيمات — غبار ضوئي / انجراف جانبي,Particle transitions — light dust / sideways drift,advanced,platform-independent,,catalogued
+CTR-180,انتقالات جسيمات,Particle transitions,انتقالات جسيمات — شرر متناثر / للداخل مجتمعة,Particle transitions — sparks / inward converging,foundation,platform-independent,,catalogued
+CTR-181,انتقالات جسيمات,Particle transitions,انتقالات جسيمات — شرر متناثر / للخارج متناثرة,Particle transitions — sparks / outward dispersing,intermediate,platform-independent,,catalogued
+CTR-182,انتقالات جسيمات,Particle transitions,انتقالات جسيمات — شرر متناثر / انجراف جانبي,Particle transitions — sparks / sideways drift,advanced,platform-independent,,catalogued
+CTR-183,انتقالات جسيمات,Particle transitions,انتقالات جسيمات — حبر/دخان ملون / للداخل مجتمعة,Particle transitions — coloured smoke/ink / inward converging,foundation,platform-independent,,catalogued
+CTR-184,انتقالات جسيمات,Particle transitions,انتقالات جسيمات — حبر/دخان ملون / للخارج متناثرة,Particle transitions — coloured smoke/ink / outward dispersing,intermediate,platform-independent,,catalogued
+CTR-185,انتقالات جسيمات,Particle transitions,انتقالات جسيمات — حبر/دخان ملون / انجراف جانبي,Particle transitions — coloured smoke/ink / sideways drift,advanced,platform-independent,,catalogued
+CTR-186,انتقالات جسيمات,Particle transitions,انتقالات جسيمات — نجوم/وميض / للداخل مجتمعة,Particle transitions — stars/sparkle / inward converging,foundation,platform-independent,,catalogued
+CTR-187,انتقالات جسيمات,Particle transitions,انتقالات جسيمات — نجوم/وميض / للخارج متناثرة,Particle transitions — stars/sparkle / outward dispersing,intermediate,platform-independent,,catalogued
+CTR-188,انتقالات جسيمات,Particle transitions,انتقالات جسيمات — نجوم/وميض / انجراف جانبي,Particle transitions — stars/sparkle / sideways drift,advanced,platform-independent,,catalogued
+CTR-189,تغييرات مشهد سينمائية,Cinematic scene changes,تغييرات مشهد سينمائية — زمني (ماضٍ/حاضر) / صوت مستمر عبر القطع,Cinematic scene changes — time shift / continuous sound bridge,foundation,platform-independent,,catalogued
+CTR-190,تغييرات مشهد سينمائية,Cinematic scene changes,تغييرات مشهد سينمائية — زمني (ماضٍ/حاضر) / صمت ثم صوت,Cinematic scene changes — time shift / silence then sound,intermediate,platform-independent,,catalogued
+CTR-191,تغييرات مشهد سينمائية,Cinematic scene changes,تغييرات مشهد سينمائية — زمني (ماضٍ/حاضر) / جسر موسيقي,Cinematic scene changes — time shift / music bridge,advanced,platform-independent,,catalogued
+CTR-192,تغييرات مشهد سينمائية,Cinematic scene changes,تغييرات مشهد سينمائية — مكاني (مكان جديد) / صوت مستمر عبر القطع,Cinematic scene changes — place shift / continuous sound bridge,foundation,platform-independent,,catalogued
+CTR-193,تغييرات مشهد سينمائية,Cinematic scene changes,تغييرات مشهد سينمائية — مكاني (مكان جديد) / صمت ثم صوت,Cinematic scene changes — place shift / silence then sound,intermediate,platform-independent,,catalogued
+CTR-194,تغييرات مشهد سينمائية,Cinematic scene changes,تغييرات مشهد سينمائية — مكاني (مكان جديد) / جسر موسيقي,Cinematic scene changes — place shift / music bridge,advanced,platform-independent,,catalogued
+CTR-195,تغييرات مشهد سينمائية,Cinematic scene changes,تغييرات مشهد سينمائية — مزاجي (إضاءة/لون) / صوت مستمر عبر القطع,Cinematic scene changes — mood shift / continuous sound bridge,foundation,platform-independent,,catalogued
+CTR-196,تغييرات مشهد سينمائية,Cinematic scene changes,تغييرات مشهد سينمائية — مزاجي (إضاءة/لون) / صمت ثم صوت,Cinematic scene changes — mood shift / silence then sound,intermediate,platform-independent,,catalogued
+CTR-197,تغييرات مشهد سينمائية,Cinematic scene changes,تغييرات مشهد سينمائية — مزاجي (إضاءة/لون) / جسر موسيقي,Cinematic scene changes — mood shift / music bridge,advanced,platform-independent,,catalogued
+CTR-198,تغييرات مشهد سينمائية,Cinematic scene changes,تغييرات مشهد سينمائية — حجمي (قرب/بعد) / صوت مستمر عبر القطع,Cinematic scene changes — scale shift / continuous sound bridge,foundation,platform-independent,,catalogued
+CTR-199,تغييرات مشهد سينمائية,Cinematic scene changes,تغييرات مشهد سينمائية — حجمي (قرب/بعد) / صمت ثم صوت,Cinematic scene changes — scale shift / silence then sound,intermediate,platform-independent,,catalogued
+CTR-200,تغييرات مشهد سينمائية,Cinematic scene changes,تغييرات مشهد سينمائية — حجمي (قرب/بعد) / جسر موسيقي,Cinematic scene changes — scale shift / music bridge,advanced,platform-independent,,catalogued
