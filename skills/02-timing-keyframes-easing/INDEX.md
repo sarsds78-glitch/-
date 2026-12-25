@@ -14,6 +14,8 @@
 
 ## مهارات Pilot الموجودة في هذا المسار
 - [`MG-KEY-001`](./MG-KEY-001-easing-made-visible/README.md) — Easing المرئي: من حركة خطية إلى حركة حية (`draft`)
+- [`MG-KEY-002`](./MG-KEY-002-graph-editor-curves/README.md) — محرر المنحنيات: قراءة منحنى القيمة وضبط المقابض (`draft`)
+- [`MG-KEY-003`](./MG-KEY-003-hold-step-interpolation/README.md) — الكي فريمات الثابتة Hold والمتدرجة Step: حركة إطارية مقصودة (`draft`)
 
 ## الكتالوج
 كل مهارات المسار (بما فيها المخططة) في [`docs/catalogue/skills-catalogue.csv`](../../docs/catalogue/skills-catalogue.csv) — ابحث ببادئة المسار في الكتالوج.

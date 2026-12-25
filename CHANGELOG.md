@@ -4,12 +4,21 @@
 
 ## [Unreleased]
 
-### Added — Phase 3 Professional Production Library (2026-12-25, UNCOMMITTED — awaiting owner approval)
+### Added — Completion pass (2026-12-25, pre-merge hardening of PR #1)
+- Full audit of all 95 PR files — see `docs/audit/COMPLETION-REVIEW-2026-12-25.md`.
+- Completed **107 missing template sections** across 35 existing pilots; every draft now carries the full skill template (when/when-not, setup, acceptance exercise, production use included).
+- **12 new complete pilot skills** in previously underrepresented tracks (KEY-002/003, 2D-002/003, COL-002/003, AND-001/002, DEL-001/002, PRO-001/002) — catalogue now **48 draft / 1,052 planned / 0 verified**.
+- All 16 track `INDEX.md` pilot lists regenerated from the catalogue (they were stale, listing only the original Phase 2 pilot per track).
+- Validator strengthened with two new gates: full-template-section presence for every draft, and INDEX↔catalogue pilot-list sync. Heading/format fixes applied (incl. a diacritic that broke a required-heading match).
+- README counts updated; completion sections appended to `EXPANSION-ROADMAP.md` and `PHASE3-SEARCH-INDEX.md`.
+
+
+### Added — Phase 3 Professional Production Library (2026-12-25; committed in PR #1 — awaiting merge approval)
 - 24 new draft pilot skills across 8 categories (transitions ×3, camera/3D ×3, kinetic typography ×3, visual identity ×3, VFX ×3, advertising ×3, AI video ×3, sound design ×3) — occupying existing planned catalogue slots (no duplicates); catalogue now 36 draft / 1,064 planned / 0 verified.
 - Technique catalogues: `techniques-cinematic-transitions.csv` (200, CTR) · `techniques-kinetic-typography.csv` (300, KTY) · `techniques-visual-identity.csv` (100, VID) + `TECHNIQUE-CATALOGUES.md` (documented parameter axes; rows are catalogued, not full docs).
 - `PHASE3-SEARCH-INDEX.md` (24 pilots by category/difficulty/platform) · `PROFESSIONAL-ADVERTISING-PRODUCTION.md` · `AI-VIDEO-PROMPTING-WORKFLOWS.md`.
 - Existing 12 pilots completed with Required-tools + Quality-checklist sections; skill template and validator updated to enforce all Phase 3 fields and technique-catalogue counts. Validator standards list expanded (a Phase 2 edit that had failed to apply was repaired).
-- Roadmap updated with Phase 3 wave progress. No commit/push/PR made for Phase 3.
+- Roadmap updated with Phase 3 wave progress. Committed and pushed to `arena/4ee17a4f-repo` as PR #1 (commit `afc9eb6`), then completed further by the completion pass above.
 
 ### Added — Professional Quality Review (2026-12-25, pre-commit)
 - `docs/audit/QUALITY-REVIEW-2026-12-25.md`: per-skill accuracy/completeness/usefulness review of all 12 pilots, issues found and fixes applied.

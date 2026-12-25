@@ -13,7 +13,8 @@
 - أرشفة مشاريع (project archiving)
 
 ## مهارات Pilot الموجودة في هذا المسار
-- لا شيء بعد — كل مهارات هذا المسار `planned` في الكتالوج.
+- [`MG-DEL-001`](./MG-DEL-001-vertical-delivery-specs/README.md) — مواصفات تسليم المنصات العمودية: بناء سلّم تصدير موثّق لكل منصة (`draft`)
+- [`MG-DEL-002`](./MG-DEL-002-delivery-package-archive/README.md) — حزمة التسليم والأرشفة: تسمية ملفات وإصدارات ونسخ احتياطي لمشروع موشن (`draft`)
 
 ## الكتالوج
 كل مهارات المسار (بما فيها المخططة) في [`docs/catalogue/skills-catalogue.csv`](../../docs/catalogue/skills-catalogue.csv) — ابحث ببادئة المسار في الكتالوج.

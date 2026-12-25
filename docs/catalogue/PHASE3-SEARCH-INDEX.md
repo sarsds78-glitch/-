@@ -80,3 +80,24 @@ python3 tools/validators/validate_library.py          # سلامة الكتال�
 grep -i "parallax" docs/catalogue/skills-catalogue.csv
 grep "MG-AI-00" docs/catalogue/skills-catalogue.csv
 ```
+
+## إلحاق Completion Pass (2026-12-25) — 12 Pilot جديدة
+
+أضيفت بعد مراجعة الـPR الكاملة، في المسارات الأقل تمثيلاً (خانات مخططة موجودة أصلاً):
+
+| المعرّف | المسار | المستوى | المنصة |
+|---|---|---|---|
+| MG-KEY-002 | Timing/Keyframes | intermediate | platform-independent |
+| MG-KEY-003 | Timing/Keyframes | foundation | platform-independent |
+| MG-2D-002 | 2D Animation | intermediate | platform-independent |
+| MG-2D-003 | 2D Animation | intermediate | platform-independent |
+| MG-COL-002 | Color/Light | intermediate | platform-independent |
+| MG-COL-003 | Color/Light | intermediate | platform-independent |
+| MG-AND-001 | Android Motion Creation | intermediate | android |
+| MG-AND-002 | Android Motion Creation | foundation | android |
+| MG-DEL-001 | Delivery/QC | intermediate | platform-independent |
+| MG-DEL-002 | Delivery/QC | foundation | platform-independent |
+| MG-PRO-001 | Professional Practice | foundation | platform-independent |
+| MG-PRO-002 | Professional Practice | intermediate | platform-independent |
+
+**المجموع بعد الإلحاق:** 48 مسوّدة `draft` · 1,052 `planned` · 0 `verified` — كلها غير مُختبرةٍ على جهازٍ بعد (`draft`) كما في بقية الفهرس.

@@ -14,6 +14,8 @@
 
 ## مهارات Pilot الموجودة في هذا المسار
 - [`MG-COL-001`](./MG-COL-001-correction-order/README.md) — ترتيب تصحيح اللون: تعريض ثم تباين ثم تشبع (`draft`)
+- [`MG-COL-002`](./MG-COL-002-protect-product-skin-tones/README.md) — حماية ألوان المنتج والبشرة أثناء التدرّج الجريء (`draft`)
+- [`MG-COL-003`](./MG-COL-003-mood-grade-transforms/README.md) — تحويلات مزاجية: نهاري نظيف وليل دافئ وفاخر أسود-ذهبي (`draft`)
 
 ## الكتالوج
 كل مهارات المسار (بما فيها المخططة) في [`docs/catalogue/skills-catalogue.csv`](../../docs/catalogue/skills-catalogue.csv) — ابحث ببادئة المسار في الكتالوج.

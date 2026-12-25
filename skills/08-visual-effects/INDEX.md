@@ -14,6 +14,9 @@
 
 ## مهارات Pilot الموجودة في هذا المسار
 - [`MG-VFX-001`](./MG-VFX-001-clean-mask-composite/README.md) — فصل الطبقات بماسك نظيف (`draft`)
+- [`MG-VFX-002`](./MG-VFX-002-particle-layer-effects/README.md) — جسيمات بطبقات عنصرية: غبارٌ ووميضٌ منضبط الكثافة (`draft`)
+- [`MG-VFX-003`](./MG-VFX-003-smoke-fire-simulation/README.md) — محاكاة الدخان والنار بطبقات شفافة: حدود الواقعية بصراحة (`draft`)
+- [`MG-VFX-004`](./MG-VFX-004-glow-distortion-effects/README.md) — التوهج والتشويه الرقمي المنضبط: خفيفٌ مقصود لا مهرجان مؤثرات (`draft`)
 
 ## الكتالوج
 كل مهارات المسار (بما فيها المخططة) في [`docs/catalogue/skills-catalogue.csv`](../../docs/catalogue/skills-catalogue.csv) — ابحث ببادئة المسار في الكتالوج.

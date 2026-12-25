@@ -14,6 +14,9 @@
 
 ## مهارات Pilot الموجودة في هذا المسار
 - [`MG-AI-001`](./MG-AI-001-ai-pipeline-provenance-gate/README.md) — خط إنتاج فيديو بالذكاء الاصطناعي مع بوابة مصدر وترخيص (`draft`)
+- [`MG-AI-002`](./MG-AI-002-text-to-video-prompting/README.md) — برومبت Text-to-Video احترافي: لقطةٌ تُكتَب قبل أن تُولَّد (`draft`)
+- [`MG-AI-003`](./MG-AI-003-image-to-video-animation/README.md) — تحريك صورة ثابتة إلى فيديو: هويةٌ محفوظة وحركةٌ مقصودة (`draft`)
+- [`MG-AI-004`](./MG-AI-004-character-consistency-and-enhancement/README.md) — اتساق الشخصية والهوية عبر لقطات AI وتعزيزٌ بحذرٍ موثّق (`draft`)
 
 ## الكتالوج
 كل مهارات المسار (بما فيها المخططة) في [`docs/catalogue/skills-catalogue.csv`](../../docs/catalogue/skills-catalogue.csv) — ابحث ببادئة المسار في الكتالوج.

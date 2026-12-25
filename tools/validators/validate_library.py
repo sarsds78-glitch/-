@@ -106,6 +106,44 @@ for fname, prefix, expected in (
     if not all(t.startswith(prefix + "-") for t in tids):
         err(f"{fname}: bad technique id prefix")
 
+# 7) Completion-pass gates: full template sections on every draft + INDEX sync
+TEMPLATE_SECTIONS = (
+    "## النتيجة (Outcome)",
+    "## متى تستخدمه ومتى لا (When / when not to use it)",
+    "## الإعدادات (Setup)",
+    "## الخطوات (Steps)",
+    "## أخطاء شائعة (Common failures)",
+    "## تمرين القبول (Exercise + acceptance checklist)",
+    "## الاستخدام الإنتاجي (Production use)",
+    "## القيود والترخيص (Limitations & licensing)",
+    "## English summary",
+)
+for r in rows:
+    if r["status"] == "draft":
+        text = open(os.path.join(ROOT, r["path"]), encoding="utf-8").read()
+        for sec in TEMPLATE_SECTIONS:
+            if sec not in text:
+                err(f"{r['id']}: pilot missing template section {sec!r}")
+
+from collections import defaultdict
+by_track = defaultdict(list)
+for r in rows:
+    if r["status"] == "draft":
+        by_track[r["track_folder"]].append(r["id"])
+for tfolder, draft_ids in by_track.items():
+    ipath = os.path.join(ROOT, "skills", tfolder, "INDEX.md")
+    if not os.path.isfile(ipath):
+        err(f"INDEX missing for track {tfolder}")
+        continue
+    itext = open(ipath, encoding="utf-8").read()
+    for did in draft_ids:
+        if did not in itext:
+            err(f"{tfolder}/INDEX.md: draft {did} not listed")
+    mentioned = set(re.findall(r"MG-[A-Z0-9]{2,3}-\d{3}", itext))
+    extra = mentioned - set(draft_ids)
+    if extra:
+        err(f"{tfolder}/INDEX.md: lists non-draft/stale ids {sorted(extra)[:5]}")
+
 from collections import Counter
 counts = Counter(r["status"] for r in rows)
 print(f"catalogue: {len(rows)} rows | statuses: {dict(counts)}")

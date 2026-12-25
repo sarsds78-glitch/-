@@ -14,6 +14,9 @@
 
 ## مهارات Pilot الموجودة في هذا المسار
 - [`MG-BRD-001`](./MG-BRD-001-logo-reveal-system/README.md) — نظام Logo Reveal بثلاث مدد (`draft`)
+- [`MG-BRD-002`](./MG-BRD-002-luxury-brand-animation/README.md) — تحريك براند فاخر: توقيعٌ واحد وصمتٌ طويل (`draft`)
+- [`MG-BRD-003`](./MG-BRD-003-intro-outro-brand-package/README.md) — حزمة مقدمة/خاتمة براند: نظامٌ كامل لا لقطة واحدة (`draft`)
+- [`MG-BRD-004`](./MG-BRD-004-animated-brand-symbols-system/README.md) — نظام رموز براند متحركة: أربع حركات تُعلَّم المجموعة (`draft`)
 
 ## الكتالوج
 كل مهارات المسار (بما فيها المخططة) في [`docs/catalogue/skills-catalogue.csv`](../../docs/catalogue/skills-catalogue.csv) — ابحث ببادئة المسار في الكتالوج.

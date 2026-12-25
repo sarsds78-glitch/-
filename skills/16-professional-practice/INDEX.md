@@ -13,7 +13,8 @@
 - أخلاقيات وتراخيص (ethics and licensing practice)
 
 ## مهارات Pilot الموجودة في هذا المسار
-- لا شيء بعد — كل مهارات هذا المسار `planned` في الكتالوج.
+- [`MG-PRO-001`](./MG-PRO-001-brief-to-shot-list/README.md) — من البريف إلى قائمة اللقطات: تحويل طلب عميل مبهم إلى خطة تصوير قابلة للتنفيذ (`draft`)
+- [`MG-PRO-002`](./MG-PRO-002-client-revision-rounds/README.md) — إدارة مراجعات العميل: جولات منظمة بملاحظات زمنية وقرارات موثقة (`draft`)
 
 ## الكتالوج
 كل مهارات المسار (بما فيها المخططة) في [`docs/catalogue/skills-catalogue.csv`](../../docs/catalogue/skills-catalogue.csv) — ابحث ببادئة المسار في الكتالوج.

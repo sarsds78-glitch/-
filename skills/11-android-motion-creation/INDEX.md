@@ -13,7 +13,8 @@
 - حدود شاشة اللمس والدقة (touch precision limits)
 
 ## مهارات Pilot الموجودة في هذا المسار
-- لا شيء بعد — كل مهارات هذا المسار `planned` في الكتالوج.
+- [`MG-AND-001`](./MG-AND-001-mobile-performance-export-tiers/README.md) — أداء الهاتف وحدود التصدير: درجات دقة وإطار حسب قدرة جهازك (`draft`)
+- [`MG-AND-002`](./MG-AND-002-touch-precision-timeline/README.md) — الدقة باللمس: زوم التايملاين والتقاط الإطارات على الشاشة الصغيرة (`draft`)
 
 ## الكتالوج
 كل مهارات المسار (بما فيها المخططة) في [`docs/catalogue/skills-catalogue.csv`](../../docs/catalogue/skills-catalogue.csv) — ابحث ببادئة المسار في الكتالوج.
