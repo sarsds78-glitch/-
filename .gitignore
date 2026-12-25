@@ -1,0 +1,44 @@
+# --- Operating systems ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Editors ---
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- Node / Python tooling ---
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# --- Adobe After Effects scratch (never commit cache/renders) ---
+# NOTE: templates/ and presets/ binaries are intentionally NOT ignored;
+# each must carry its .md sidecar (see docs/standards/LICENSING.md).
+*.aea
+Autosave/
+Adobe After Effects Auto-Save/
+# project cache & previews
+.ae_cache/
+# rendered outputs (keep only deliberate, licence-clean references under examples/)
+renders/
+exports/
+*.mp4
+*.mov
+*.avi
+output/
+
+# --- Mobile editing scratch ---
+*.tmp
+cache/
+.alight/
+.capcut/
+# large scratch media lives outside the repo; reference it, don't vendor it
+scratch-media/
+
+# --- Logs / misc ---
+*.log
+*.bak

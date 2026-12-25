@@ -1,0 +1,9 @@
+// MG-AE-001 — loopOut (DRAFT — UNTESTED in After Effects)
+// ⚠️ Requires Adobe After Effects on Windows or macOS.
+// ⚠️ Not yet verified on any AE version. See README Test record.
+//
+// Ping-pong (recommended starting point for oscillation):
+loopOut("pingpong")
+
+// Direct cycle (use only when last key ~= first key, else a visible jump):
+// loopOut("cycle")
